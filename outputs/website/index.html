@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Supply Chain & Warehouse Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="brand">
+          <div class="brand-mark">SC</div>
+          <div>
+            <p>Smart Chain</p>
+            <span>Warehouse OS</span>
+          </div>
+        </div>
+
+        <nav class="nav-list" id="moduleNav"></nav>
+
+        <div class="system-card">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Live operations</strong>
+            <small>JWT secured API layer</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Supply chain command center</p>
+            <h1 id="pageTitle">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <label class="search-box" for="searchInput">
+              <span>Search</span>
+              <input id="searchInput" type="search" placeholder="Products, orders, suppliers" />
+            </label>
+            <label class="role-picker" for="roleSelect">
+              <span>Role</span>
+              <select id="roleSelect">
+                <option>Admin</option>
+                <option>Warehouse Manager</option>
+                <option>Supplier</option>
+                <option>Delivery Executive</option>
+              </select>
+            </label>
+            <button class="icon-button" id="alertButton" title="Low-stock alerts" aria-label="Low-stock alerts">!</button>
+          </div>
+        </header>
+
+        <section id="content" class="content-grid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
